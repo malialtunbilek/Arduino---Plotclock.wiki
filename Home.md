@@ -1,7 +1,4 @@
-<.l
- Arduino---Plotclock
-
-Arduino ile Saati Yazan Robot - Plotclock
+# Arduino ile Saati Yazan Robot - Plotclock
 
 Merhaba arkadaşlar, bu yazımızda Arduino ile mevcut saat bilgisini, kullandığı kalem sayesinde önündeki tahtaya yazan bir robotik kol yapacağız.
 
